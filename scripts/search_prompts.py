@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""gpt-image-optimizer 深度检索层：搜索 15,210 条社区 prompt 数据。
+"""gpt-image-optimizer 深度检索层：搜索社区 prompt 和本地科研样例。
 
-数据来源：YouMind-OpenLab/ai-image-prompts-skill（MIT），data/prompts/*.json
+数据来源：YouMind-OpenLab/ai-image-prompts-skill（MIT）及本地 scientific-figure.json
 用法：
   python3 scripts/search_prompts.py search "关键词1 关键词2" [--category poster-flyer] [--limit 8]
   python3 scripts/search_prompts.py view 35920            # 按 id 查看全文
@@ -23,7 +23,7 @@ DATA_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__
 ALL_CATEGORIES = [
     "app-web-design", "comic-storyboard", "ecommerce-main-image", "game-asset",
     "infographic-edu-visual", "others", "poster-flyer", "product-marketing",
-    "profile-avatar", "social-media-post", "youtube-thumbnail",
+    "profile-avatar", "social-media-post", "youtube-thumbnail", "scientific-figure",
 ]
 
 # 中→英术语映射：数据主体为英文 prompt，中文关键词需扩展为英文同义词（任一命中即算）。
@@ -180,7 +180,7 @@ def cmd_view(args):
 
 
 def main():
-    p = argparse.ArgumentParser(description="深度检索 15,210 条社区生图 prompt")
+    p = argparse.ArgumentParser(description="深度检索社区生图 prompt 和科研绘图样例")
     sub = p.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("search", help="关键词检索（多词 AND）")
     s.add_argument("query")

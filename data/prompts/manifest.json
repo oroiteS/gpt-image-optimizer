@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-10-07T03:09:01.560Z",
-  "totalPrompts": 15752,
+  "updatedAt": "2026-12-25T06:31:32.788Z",
+  "totalPrompts": 15218,
   "categories": [
     {
       "slug": "profile-avatar",
@@ -67,6 +67,12 @@
       "title": "Uncategorized",
       "file": "others.json",
       "count": 1101
+    },
+    {
+      "slug": "scientific-figure",
+      "title": "Scientific Figure",
+      "file": "scientific-figure.json",
+      "count": 8
     }
   ]
 }

@@ -1,6 +1,8 @@
-# 信息图 · 数据 · 科研图
+# 信息图 · 数据
 
-> 定位：覆盖"把知识、数据、结构画成一张图"的需求——拆解信息图、科普挂图/知识卡、论文图、架构图、数据可视化与技术爆炸图。写作前先读 2-3 条最相关样例，套用其结构而非照抄内容。
+> 涉及科研论文、模型架构、机制或实验结果时，转到[科研绘图](scientific-figure.md)。本页的论文样例只示范描述结构，不能用作研究事实。
+
+> 定位：覆盖"把知识、数据、结构画成一张图"的需求——拆解信息图、科普挂图/知识卡、数据可视化与技术爆炸图。写作前先读 2-3 条最相关样例，套用其结构而非照抄内容。
 
 tags: 信息图, 科普挂图, 论文配图, 架构图, 数据可视化, 爆炸图
 
@@ -74,7 +76,7 @@ D. Compact table-style performance summary with three rows: "AUROC", "C-index", 
 Style requirements: white background, light gray axes, thin lines, ample margins, muted teal, dusty blue, soft coral, pale sand, no neon, no dark background, Nature journal figure aesthetics, readable labels, precise arrows, subtle gridlines, no decorative clutter, no fake logos, no watermark.
 ```
 
-**点评**：A–D 每个面板给出确切的节点、数字、轴标签，末尾统一"Style requirements"段（白底/细线/柔和色/无霓虹/无假 logo）——科研图的可信度全部来自这些具体值。
+**点评**：借鉴逐面板描述与统一样式的写法。示例排除数无法解释全部筛选差额，生存曲线也没有原始数据。不要复用其中的数字或让模型绘制真实结果。
 **来源**：GPT-Image2-Skill · No.76
 
 ### 【模型架构图】
@@ -175,4 +177,4 @@ Constraints: No people, no hands, no blood or gore, no cartoon styling, no messy
 5. **中文乱码防护**：显式要求"简体中文、清晰可读、无乱码错字、无英文拼音"，avoid 里点各 tiny text / garbled characters / blurry text（No. 69/11）。
 6. **精确数量防漂移**：复杂结构用 exactly N 句式锁死部件数/标签数/面板数，并逐条命名每个部件（R49 的 exactly 13 + exactly 7；awesome-gpt-image-2 全库实测统计）。
 7. **用"像 A 不像 B"声明调性**：像博物馆展板/图鉴/工程白皮书，不像广告海报/电商详情页/动漫插图（No. 69/10），边界词成对给。
-8. **数据必须写实值**：论文图/统计图的节点、样本数、轴标签、图例值逐个给出（n=1,248、"Temp °C"），禁止模型编造数据；小倍数图还要锁"跨面板一致坐标轴"（No. 76/15）。
+8. **数据来源**：仅使用已知数值和单位。可比的小倍数图统一坐标尺度，真实实验结果保留原始图层。
